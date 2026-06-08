@@ -1,0 +1,27 @@
+{% extends 'index.html' %}
+
+{% block content %}
+
+<h2 class="titolo">Il tuo programma di allenamento</h2>
+
+{% if allenamento %}
+
+    <div class="scheda {{ allenamento['tipo']|lower }}">
+
+        <h3>{{ allenamento['nome_programma'] }}</h3>
+
+        <pre>{{ allenamento['descrizione'] }}</pre>
+
+    </div>
+
+{% else %}
+
+    <p>Nessun allenamento assegnato.</p>
+
+{% endif %}
+
+    <br>
+
+<a href="/dashboard">Torna alla dashbord</a>
+
+{% endblock %}

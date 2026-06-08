@@ -1,0 +1,31 @@
+{% extends 'index.html' %}
+
+{% block content %}
+
+<h2>Utenti Registrati</h2>
+
+<table>
+    <tr>
+        <th>ID</th>
+        <th>Nome</th>
+        <th>Email</th>
+        <th>Abbonamento</th>
+        <th>Obiettivo</th>
+        <th>Livello</th>
+    </tr>
+
+{% for u in utenti %}
+
+    <tr>
+        <td>{{ u.id }}</td>
+        <td>{{ u.nome }}</td>
+        <td>{{ u.email }}</td>
+        <td>{{ u.abbonamento }}</td>
+        <td>{{ u.obiettivo }}</td>
+        <td>{{ u.livello }}</td>
+    </tr>
+
+{% endfor %}
+</table>
+
+{% endblock %}

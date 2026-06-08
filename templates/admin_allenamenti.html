@@ -1,0 +1,33 @@
+{% extends 'index.html' %}
+
+{% block content %}
+
+<h2 class="titolo">Allenamenti Clienti</h2>
+
+<div style="margin-bottom: 20px;">
+    <a href="{{ url_for('admin_dashboard') }}" class="back-btn">Torna al pannello admin</a>
+</div>
+
+<div class="admin-grid">
+
+    {% for a in allenamenti %}
+
+    <div class="scheda">
+
+        <h3>{{ a.nome_programma }}</h3>
+
+        <p><strong>Cliente:</strong> {{ a.utente_nome }}</p>
+
+        <span class="badge">{{ a.tipo }}</span>
+
+        <br><br>
+
+        <a href="{{ url_for('admin_vedi_allenamento', allenamento_id=a['id']) }}">Vedi scheda completa</a>
+
+    </div>
+
+    {% endfor %}
+
+</div>
+
+{% endblock %}

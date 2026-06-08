@@ -1,0 +1,293 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    background: #f4f4f4;
+}
+
+.nav-links {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.nav-links a {
+    margin: 0;
+}
+
+nav {
+    background: #111;
+    color: white;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    margin-left: 15px;
+    margin-top: 30px;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+    margin-top: 15px;
+    text-align: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+input,
+select,
+button {
+    padding: 10px;
+    font-size: 16px;
+}
+
+button {
+    background: #111;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #444;
+}
+
+.hero {
+    margin-top: 30px;
+    background: rgb(212, 30, 30);
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: black;
+    color: white;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: rgb(255, 255, 255);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+table th,
+table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+}
+
+.msg {
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    font-weight: bold;
+    width: fit-content;
+    text-align: left;
+}
+
+.flash {
+    padding: 12px;
+    margin: 10px;
+    border-radius: 8px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.flash.error {
+    background-color: #ffdddd;
+    color: #d60000;
+    border: 2px solid #d60000;
+}
+
+.flash.success {
+    background-color: #ddffdd;
+    color: #008000;
+    border: 2px solid #008000;
+}
+
+.esercizi {
+    list-style: none;
+    padding: 0;
+}
+
+.contenuto ul {
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.contenuto li {
+    margin-bottom: 12px;
+}
+
+.contenuto li strong {
+    font-weight: 700;
+    color: black;
+    font-size: 1.05em;
+}
+
+.titolo {
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 30px;
+}
+
+a {
+    display: block;
+    width: 200px;
+    text-align: center;
+    text-decoration: none;
+    color: white;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(8px);
+    padding: 12px;
+    margin: 12px 0;
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: 1.1rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+a:hover {
+    transform: translateY(-5px);
+    background: rgba(255, 255, 255, 0.15);
+    box-shadow: 0 12px 30px rgba(0, 0, 0.35);
+}
+
+a:last-child {
+    background: rgba(220, 38, 38, 0.2);
+    border-color: rgba(220, 38, 38, 0.3);
+}
+
+a:last-child:hover {
+    background: rgba(220, 38, 38, 0.4);
+}
+
+.scheda {
+    background-color: #ffffff;
+    max-width: 700px;
+    margin: 0 auto 40px auto;
+    padding: 25px;
+    border-radius: 12px;
+    border: 3px solid transparent;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.25s ease, box shadow 0.25s ease;
+}
+
+.scheda:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+.scheda h3 {
+    font-size: 1.6rem;
+    margin-bottom: 15px;
+    border-bottom: 2px solid;
+    padding-bottom: 5px;
+}
+
+.scheda pre {
+    background-color: #f0f0f0;
+    padding: 15px;
+    border-radius: 8px;
+    font-family: 'Courier New', Courier, monospace;
+    white-space: pre-wrap;
+    overflow-x: auto;
+    color: #2c3e50;
+    line-height: 1.4;
+}
+
+.scheda.principiante {
+    border-color: #3498db;
+}
+
+.scheda.principiante h3 {
+    color: #3498db;
+}
+
+.scheda.intermedio {
+    border-color: #f1c40f;
+}
+
+.schda.intermedio h3 {
+    color: #f1c40f;
+}
+
+.scheda.avanzato {
+    border-color: #e74c3c;
+}
+
+.scheda.avanzato h3 {
+    color: #e74c3c;
+}
+
+.scheda.forza {
+    border-color: #8e44ad;
+}
+
+.scheda.forza h3 {
+    color: #8e44ad;
+}
+
+.scheda.dimagrimento {
+    border-color: #27ae60;
+}
+
+.scheda.dimagrimento h3 {
+    color: #27ae60;
+}
+
+.admin-grid {
+    display: flex !important;
+    flex-direction: row;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+.back-btn {
+    display: inline-block;
+    padding: 10px 15px;
+    background: #2c3e50;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.back-btn:hover {
+    opacity: 0.9;
+}

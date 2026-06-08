@@ -1,0 +1,34 @@
+{% extends 'index.html' %}
+
+{% block content %}
+
+<h2>Registrazione</h2>
+
+<form method="POST">
+    <input type="text" name="nome" placeholder="Nome" required>
+    <input type="email" name="email" placeholder="Email" required>
+    <input type="password" name="password" placeholder="Password" required>
+    <select name="abbonamento">
+        <option value="Mensile">Mensile</option>
+        <option value="Trimestrale">Trimestrale</option>
+        <option value="Annuale">Annuale</option>
+    </select>
+
+    <select name="obiettivo" required>
+        <option value="">Seleziona un obiettivo</option>
+        <option value="massa">Aumento massa</option>
+        <option value="dimagrimento">Dimagrimento</option>
+        <option value="forza">Forza</option>
+    </select>
+
+    <select name="livello" required>
+        <option value="">Seleziona livello</option>
+        <option value="principiante">Principiante</option>
+        <option value="intermedio">Intermedio</option>
+        <option value="avanzato">Avanzato</option>
+    </select>
+    
+    <button type="submit">Registrati</button>
+</form>
+
+{% endblock %}

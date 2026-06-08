@@ -1,0 +1,21 @@
+{% extends 'index.html' %}
+
+{% block content %}
+
+<h2>Dettaglio Allenamento</h2>
+
+<div class="scheda">
+
+    <h3>{{ allenamento['nome_programma'] }}</h3>
+
+    <p><strong>Cliente:</strong> {{ allenamento['utente_nome'] }}</p>
+
+    <p><strong>Tipo:</strong> {{ allenamento['tipo'] }}</p>
+
+    <pre>{{ allenamento['descrizione'] }}</pre>
+
+</div>
+
+    <a href="{{ url_for('admin_allenamenti') }}">Torna indietro</a>
+
+{% endblock %}

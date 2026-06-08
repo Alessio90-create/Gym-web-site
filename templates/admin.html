@@ -1,0 +1,80 @@
+<div class="admin-home">
+<h2>Benvenuto {{ session['nome'] }}</h2>
+
+    <div class="menu-container">
+
+{% if session['ruolo']=='admin' %}
+    <a class="menu-btn admin" href="{{ url_for('admin_dashboard') }}">Pannello Admin</a>
+    <a class="menu-btn users" href="{{ url_for('utenti') }}">Gestione Utenti</a>
+{% endif %}
+
+<a class="menu-btn training" href="{{ url_for('allenamenti')}}">Allenamenti</a>
+<a class="menu-btn logout" href="{{ url_for('logout')}}">Logout</a>
+
+    </div>
+</div>
+
+<style>
+.nav-links {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.nav-links a {
+    margin: 0;
+}
+
+.admin-home {
+    max-width: 700px;
+    margin: auto;
+    text-align: center;
+}
+
+.admin-home h2 {
+    color: #2c3e50;
+    margin-bottom: 30px;
+    font-size: 2rem;
+}
+
+.menu-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.menu-btn {
+    display: block;
+    text-decoration: none;
+    color: white;
+    padding: 16px 20px;
+    border-radius: 12px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    transition: all 0.25s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.menu-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+.admin {
+    background: #2c3e50;
+}
+
+.users {
+    background: #3498db;
+}
+
+.training {
+    background: #27ae60;
+}
+
+.logout {
+    background: #e74c3c;
+}
+</style> 
